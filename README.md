@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v1.0.0 · 五段均衡器
+## v2.0.0 · 动态十段
 
-历史构建 / Archived
+仅安装包 / Binary only
 
-系统五段 EQ、低音、人声和高音预设，支持后台运行和本地保存。
+新增双声道十段、切换失败回退、设置隔离和控制权提示。
 
-Five-band system EQ, bass, voice and treble presets, background operation and saved settings.
+Dual-channel ten-band mode, isolated settings, fallback and control status.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 
