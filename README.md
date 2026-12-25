@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.1.5 · 钢琴独奏四稿
+## v3.1.6 · 预设校订
 
 测试 / Test
 
-保留三稿低音，三个高频目标各提高 0.5 dB。另附低高音试听测试。
+根据公开资料调整其余曲线和说明，保留游戏原声和钢琴定稿。
 
-Kept the bass and added 0.5 dB to three treble targets. Included a tone test.
+Revised reference presets while preserving the approved piano and score curves.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 

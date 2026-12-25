@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.1.6 · 预设校订
+
+测试 / Test
+
+根据公开资料调整其余曲线和说明，保留游戏原声和钢琴定稿。
+
+Revised reference presets while preserving the approved piano and score curves.
+
 ## v3.1.5 · 钢琴独奏四稿
 
 测试 / Test
