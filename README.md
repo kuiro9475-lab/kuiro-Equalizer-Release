@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.1.1 · 频率位置校正
+## v3.1.2 · 游戏原声二稿
 
 测试 / Test
 
-修复同一个低频采样点重复显示在多根柱子的问题。
+减轻中低频遮挡，改善高频细节，处理频谱被占用的情况。
 
-Corrected duplicate low-frequency FFT bin mapping.
+Reduced masking in game scores and handled occupied visualizers.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 

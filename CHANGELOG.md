@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.1.2 · 游戏原声二稿
+
+测试 / Test
+
+减轻中低频遮挡，改善高频细节，处理频谱被占用的情况。
+
+Reduced masking in game scores and handled occupied visualizers.
+
 ## v3.1.1 · 频率位置校正
 
 测试 / Test
