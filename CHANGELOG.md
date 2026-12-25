@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.1.0 · 彩色频谱
+
+测试 / Test
+
+放大频谱并按频率着色，接入同批次的动态前级衰减。
+
+Larger color-coded spectrum and experimental preamp attenuation.
+
 ## v3.0.2 · 弱信号显示
 
 测试 / Test

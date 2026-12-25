@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.0.2 · 弱信号显示
+## v3.1.0 · 彩色频谱
 
 测试 / Test
 
-调整频谱显示灵敏度、平直标签和部分人声预设。
+放大频谱并按频率着色，接入同批次的动态前级衰减。
 
-Improved low-level visibility, flat labels and vocal presets.
+Larger color-coded spectrum and experimental preamp attenuation.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 
