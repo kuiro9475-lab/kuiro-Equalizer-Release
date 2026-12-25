@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v7.0.0 · 组合音效
+## v7.0.1 · 可视化生命周期
 
-仅记录 / Notes only
+历史构建 / Archived
 
-新增自定义 5–32 段、独立开关、设备规则、配色、耳机资料索引、projectM 可视化和可选恢复。播放器定向受限。
+修复原生可视化开启采样时不断重建的问题。
 
-Custom 5–32 bands, independent switches, device rules, colors, headphone index, projectM and recovery. Targeting is restricted.
+Fixed repeated native visualizer recreation when capture starts.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 

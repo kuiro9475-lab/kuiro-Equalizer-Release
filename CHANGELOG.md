@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v7.0.1 · 可视化生命周期
+
+历史构建 / Archived
+
+修复原生可视化开启采样时不断重建的问题。
+
+Fixed repeated native visualizer recreation when capture starts.
+
 ## v7.0.0 · 组合音效
 
 仅记录 / Notes only
