@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.1.6 · 预设校订
+## v4.0.0 · 进阶调音
 
-测试 / Test
+历史构建 / Archived
 
-根据公开资料调整其余曲线和说明，保留游戏原声和钢琴定稿。
+整合单段静音、音色、平衡、压缩、限制、图形补偿、参数预览、波形、播放器识别与设置备份。
 
-Revised reference presets while preserving the approved piano and score curves.
+Band mute, tone, balance, dynamics, graphical correction, filter preview, waveform, player detection and backups.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 

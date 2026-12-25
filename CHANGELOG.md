@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v4.0.0 · 进阶调音
+
+历史构建 / Archived
+
+整合单段静音、音色、平衡、压缩、限制、图形补偿、参数预览、波形、播放器识别与设置备份。
+
+Band mute, tone, balance, dynamics, graphical correction, filter preview, waveform, player detection and backups.
+
 ## v3.1.6 · 预设校订
 
 测试 / Test
