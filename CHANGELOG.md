@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.0.2 · 弱信号显示
+
+测试 / Test
+
+调整频谱显示灵敏度、平直标签和部分人声预设。
+
+Improved low-level visibility, flat labels and vocal presets.
+
 ## v3.0.1 · 会话适配
 
 测试 / Test

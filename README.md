@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.0.1 · 会话适配
+## v3.0.2 · 弱信号显示
 
 测试 / Test
 
-独立测试构建增加指定会话的频段验证。
+调整频谱显示灵敏度、平直标签和部分人声预设。
 
-Added session-specific band probes in the test build.
+Improved low-level visibility, flat labels and vocal presets.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 
