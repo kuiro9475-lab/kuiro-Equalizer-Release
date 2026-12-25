@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.0.1 · 会话适配
+
+测试 / Test
+
+独立测试构建增加指定会话的频段验证。
+
+Added session-specific band probes in the test build.
+
 ## v3.0.0 · 调音界面升级
 
 测试 / Test
