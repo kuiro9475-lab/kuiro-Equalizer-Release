@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v5.0.0 · 功能分页
+
+历史构建 / Archived
+
+改为四大类和 19 个功能页，分离横向浏览与推杆调节。
+
+Four groups and 19 pages with separate navigation and fader gestures.
+
 ## v4.0.1 · 压缩器兼容性
 
 历史构建 / Archived
