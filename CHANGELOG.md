@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v7.0.2 · 频谱响应
+
+历史构建 / Archived
+
+增强强弱差异，刷新上限提高到每秒 20 次，明确波形和频谱切换方向。
+
+Improved range, raised the refresh cap to 20 Hz and clarified mode switching.
+
 ## v7.0.1 · 可视化生命周期
 
 历史构建 / Archived
