@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.1.4 · 钢琴独奏三稿
+## v3.1.5 · 钢琴独奏四稿
 
-仅记录 / Notes only
+测试 / Test
 
-接近平直，仅保留两处轻微中低频衰减。
+保留三稿低音，三个高频目标各提高 0.5 dB。另附低高音试听测试。
 
-Returned close to flat with two small low-mid cuts.
+Kept the bass and added 0.5 dB to three treble targets. Included a tone test.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 
