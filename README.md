@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.1.0 · 彩色频谱
+## v3.1.1 · 频率位置校正
 
 测试 / Test
 
-放大频谱并按频率着色，接入同批次的动态前级衰减。
+修复同一个低频采样点重复显示在多根柱子的问题。
 
-Larger color-coded spectrum and experimental preamp attenuation.
+Corrected duplicate low-frequency FFT bin mapping.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 

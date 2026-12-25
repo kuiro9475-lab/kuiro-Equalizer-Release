@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.1.1 · 频率位置校正
+
+测试 / Test
+
+修复同一个低频采样点重复显示在多根柱子的问题。
+
+Corrected duplicate low-frequency FFT bin mapping.
+
 ## v3.1.0 · 彩色频谱
 
 测试 / Test
