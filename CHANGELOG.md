@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.1.3 · 钢琴独奏二稿
+
+仅记录 / Notes only
+
+平滑低频衰减，复听仍偏闷。
+
+Smoother bass attenuation, still reported as muffled.
+
 ## v3.1.2 · 游戏原声二稿
 
 测试 / Test
