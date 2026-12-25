@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v2.0.1 · 中文错误提示
+
+历史构建 / Archived
+
+改进系统故障提示和前台通知。
+
+Clearer Chinese errors and foreground notifications.
+
 ## v2.0.0 · 动态十段
 
 仅安装包 / Binary only
