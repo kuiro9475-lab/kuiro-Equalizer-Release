@@ -6,15 +6,21 @@
 
 **kuiro Equalizer** · Android 系统音效调节 / System audio equalizer
 
-![Android](https://img.shields.io/badge/Android-8.0%2B-258555) ![Version](https://img.shields.io/badge/version-v8.0.0-355dcc) ![Downloads](https://img.shields.io/github/downloads/kuiro9475-lab/kuiro-Equalizer-Release/total?label=downloads)
-
-[**下载稳定版 · Download**](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases/latest)　·　[使用指南 / Guide](GUIDE.md)　·　[版本历史 / History](CHANGELOG.md)　·　[反馈 / Issues](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/issues)
+![Android](https://img.shields.io/badge/Android-8.0%2B-258555) ![Version](https://img.shields.io/badge/version-v9.0.0-355dcc) ![Downloads](https://img.shields.io/github/downloads/kuiro9475-lab/kuiro-Equalizer-Release/total?label=downloads)
 
 </div>
 
-**v8.0.0 · 稳定版 / Stable**  
-蓝紫渐变 K 图标与新品牌、版本中心、中英文更新日志、每日检查、下载校验和系统安装入口。  
-Blue-violet K icon, new identity, version center, bilingual history, daily checks, verified downloads and system installer handoff.
+**开发中 / In development** · 我是 kuiro9475YZ-lab。这款调音台是我利用空闲时间做给自己和朋友用的。只有部分功能达到我的使用要求，很多还在实验中。欢迎指出问题，请不要辱骂或攻击开发者。感谢理解。
+
+I made this for myself and friends. Many features are experimental. Please report problems respectfully. [开发者寄语 / Developer note](PROJECT_STATUS.md)
+
+**v9.0.0 · 预发布 / Pre-release**  
+加入首次阅读提示、功能状态和双语详细历史。默认检查预发布版，安装仍由你确认。  
+Adds a first-run notice, feature status and bilingual version details. Update checks include pre-releases by default. Installation requires your confirmation.
+
+[**下载预发布版 / Pre-release v9.0.0**](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases/tag/v9.0.0) · [全部下载 / Releases](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases)
+
+v8.0.0 仅检查正式版，请先备份，手动覆盖安装。 / Back up settings and upgrade manually from v8, which checks stable releases only.
 
 用熟悉的播放器听歌，在独立调音台调整音色。先从「游戏原声·均衡」「钢琴独奏」或「华语流行」开始，再切到「原声·平直」对比。应用内的调音界面为中文。
 
@@ -39,6 +45,8 @@ Keep your player. Shape the sound in a separate Android equalizer. Start with a 
 | 显示 | 实时频谱、波形、主题和原生 projectM | Live spectrum, waveform, themes and native projectM |
 | 版本 | 每日与手动检查、下载校验、完整历史 | Daily and manual checks, verified downloads and version history |
 
+[功能完成度 / Feature status](FEATURE_STATUS.md) · [使用教程 / Guide](GUIDE.md)
+
 ## 预设 / Presets
 
 **游戏与影视 · Games & film**  
@@ -62,6 +70,12 @@ Phonk·冲击、Phonk·慢速、电子舞曲、Synthwave·霓虹、高速电子�
 
 Previous builds produced audible changes with QiShui Music and Bluetooth on OPPO PKZ110. Other routes may bypass system processing. The visualizer is uncalibrated. Per-band acoustic measurements remain incomplete. Parametric controls offer previews and approximations. DVC is unavailable. Session targeting needs privileges unavailable in routine use on the tested device.
 
-[隐私与权限 / Privacy](PRIVACY.md) · [使用许可 / Terms](LICENSE.md) · [开源组件 / Notices](THIRD_PARTY.md) · [常见问题 / FAQ](GUIDE.md#常见问题--faq)
+## 版本索引 / Versions
+
+[v9.0.0](CHANGELOG.md#v9-0-0) · [v8.0.0](CHANGELOG.md#v8-0-0) · [v7.0.2](CHANGELOG.md#v7-0-2) · [v7.0.1](CHANGELOG.md#v7-0-1) · [v7.0.0](CHANGELOG.md#v7-0-0) · [v6.0.0](CHANGELOG.md#v6-0-0) · [v5.0.0](CHANGELOG.md#v5-0-0) · [v4.0.1](CHANGELOG.md#v4-0-1) · [v4.0.0](CHANGELOG.md#v4-0-0) · [v3.1.6](CHANGELOG.md#v3-1-6) · [v3.1.5](CHANGELOG.md#v3-1-5) · [v3.1.4](CHANGELOG.md#v3-1-4) · [v3.1.3](CHANGELOG.md#v3-1-3) · [v3.1.2](CHANGELOG.md#v3-1-2) · [v3.1.1](CHANGELOG.md#v3-1-1) · [v3.1.0](CHANGELOG.md#v3-1-0) · [v3.0.2](CHANGELOG.md#v3-0-2) · [v3.0.1](CHANGELOG.md#v3-0-1) · [v3.0.0](CHANGELOG.md#v3-0-0) · [v2.0.1](CHANGELOG.md#v2-0-1) · [v2.0.0](CHANGELOG.md#v2-0-0) · [v1.0.0](CHANGELOG.md#v1-0-0)
+
+[常见问题 / FAQ](FAQ.md) · [反馈规范 / Feedback](FEEDBACK.md) · [提交问题 / Issues](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/issues)
+
+[免责声明 / Disclaimer](DISCLAIMER.md) · [隐私与权限 / Privacy](PRIVACY.md) · [使用许可 / Terms](LICENSE.md) · [第三方组件 / Notices](THIRD_PARTY.md)
 
 **kuiro9475YZ-lab** · [GitHub](https://github.com/kuiro9475-lab)

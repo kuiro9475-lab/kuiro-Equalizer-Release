@@ -4,7 +4,7 @@
 
 ## 中文
 
-1. 在 [Releases](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases/latest) 选择最新稳定版 APK。首次公开发布前，这个链接可能没有内容。使用安卓 8.0 及以上设备，原生音乐可视化需要 arm64 和 OpenGL ES 3.2。升级前可在「设置 → 备份恢复」导出设置。签名冲突时请保留原应用和数据，先检查来源。
+1. 在 [Releases](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases) 选择预发布 APK。v8.0.0 首次升级须手动下载安装，保留原应用。首次启动请阅读项目说明。使用安卓 8.0 及以上设备，原生音乐可视化需要 arm64 和 OpenGL ES 3.2。升级前可在「设置 → 备份恢复」导出设置。签名冲突时请保留原应用和数据，先检查来源。
 2. 连接耳机，在汽水音乐播放熟悉的歌曲。进入「均衡 → EQ 调整」，先选系统均衡器或动态 10 段，开启 EQ。部分设备、播放路径或其他音效可能阻止处理。全局模式也可能影响其他应用。
 3. 在「预设」点击曲线立即应用，长按查看详情。试听时用「原声·平直」对比，尽量保持响度接近。若提升频段后出现失真，调低前级或减小增益。手动修改前可保存个人预设。
 4. 在「设备」手动选择耳机配置，连接规则默认关闭。AutoEq 索引提供型号和来源，补偿曲线需要自行取得授权文件并导入。参数曲线只提供预览与图形近似。
@@ -13,7 +13,7 @@
 
 ## English
 
-1. Download a stable APK from [Releases](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases/latest) once published. Android 8.0+ is required. Native visuals require arm64 and OpenGL ES 3.2. Export settings under 设置 → 备份恢复 before upgrading. If Android reports a signature mismatch, keep your installation and verify the source.
+1. Download a pre-release APK from [Releases](https://github.com/kuiro9475-lab/kuiro-Equalizer-Release/releases) and install over v8 manually for the first upgrade. Read the first-launch notice. Android 8.0+ is required. Native visuals require arm64 and OpenGL ES 3.2. Export settings under 设置 → 备份恢复 before upgrading. If Android reports a signature mismatch, keep your installation and verify the source.
 2. Connect headphones, start playback and open 均衡 → EQ 调整. Start with the system EQ or dynamic ten-band mode. Toggle EQ to compare. Global processing can affect other apps and depends on the output route and competing effects.
 3. Tap a preset in 预设 to apply it. Long-press for details. Compare with 原声·平直 at similar loudness. Lower the preamp or boosts if audio distorts.
 4. Choose profiles in 设备. Connection rules are optional. The AutoEq index contains references only. Import your own licensed curves. Parametric previews and graphical approximations have limited precision.
@@ -26,6 +26,6 @@
 
 **Why can EQ be active but inaudible?** A player or route can bypass system effects. Disable competing EQs and compare a bass-heavy passage with EQ on and off.
 
-**为什么没有历史下载？** 历史标签用于追溯开发记录，公开下载仅提供已发布的稳定包。旧测试包、失败构建和只有记录的版本不提供下载。
+**为什么没有历史下载？** 历史标签用于追溯开发记录，公开下载仅提供已发布的正式包与预发布包。旧测试包、失败构建和只有记录的版本不提供下载。
 
-**Where are older downloads?** Retrospective tags document development. Only published stable APKs are downloadable. Test, failed and notes-only versions are excluded.
+**Where are older downloads?** Retrospective tags document development. Only published stable and pre-release APKs are downloadable. Test, failed and notes-only versions are excluded.
