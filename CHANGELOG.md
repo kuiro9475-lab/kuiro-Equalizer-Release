@@ -1,4 +1,15 @@
-# 版本历史 / Changelog
+# 更新日志 / Changelog
+
+历史标签为追溯编号，仅正式发布的稳定版本提供公开下载。  
+Retrospective tags document development. Only published stable builds include public APKs.
+
+## v8.0.0 · kuiro调音台
+
+候选版 / Candidate
+
+全新品牌、版本中心、中英文更新日志、每日检查、下载校验和系统安装入口。
+
+New identity, version center, bilingual history, daily checks, verified downloads and system installer handoff.
 
 ## v7.0.2 · 频谱响应
 
@@ -159,4 +170,3 @@ Dual-channel ten-band mode, isolated settings, fallback and control status.
 系统五段 EQ、低音、人声和高音预设，支持后台运行和本地保存。
 
 Five-band system EQ, bass, voice and treble presets, background operation and saved settings.
-
