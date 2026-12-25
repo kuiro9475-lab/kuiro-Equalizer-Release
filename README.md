@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v3.1.3 · 钢琴独奏二稿
+## v3.1.4 · 钢琴独奏三稿
 
 仅记录 / Notes only
 
-平滑低频衰减，复听仍偏闷。
+接近平直，仅保留两处轻微中低频衰减。
 
-Smoother bass attenuation, still reported as muffled.
+Returned close to flat with two small low-mid cuts.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 

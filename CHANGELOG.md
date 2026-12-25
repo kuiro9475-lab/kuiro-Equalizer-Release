@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.1.4 · 钢琴独奏三稿
+
+仅记录 / Notes only
+
+接近平直，仅保留两处轻微中低频衰减。
+
+Returned close to flat with two small low-mid cuts.
+
 ## v3.1.3 · 钢琴独奏二稿
 
 仅记录 / Notes only
