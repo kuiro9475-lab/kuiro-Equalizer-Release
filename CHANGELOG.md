@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v3.0.0 · 调音界面升级
+
+测试 / Test
+
+加入竖向推杆、设备配置、深浅主题、25 种预设、实时频谱、实验性多段和 AutoEq 文本导入。
+
+Vertical faders, profiles, themes, 25 presets, live spectrum, experimental layouts and AutoEq import.
+
 ## v2.0.1 · 中文错误提示
 
 历史构建 / Archived

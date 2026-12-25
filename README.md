@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v2.0.1 · 中文错误提示
+## v3.0.0 · 调音界面升级
 
-历史构建 / Archived
+测试 / Test
 
-改进系统故障提示和前台通知。
+加入竖向推杆、设备配置、深浅主题、25 种预设、实时频谱、实验性多段和 AutoEq 文本导入。
 
-Clearer Chinese errors and foreground notifications.
+Vertical faders, profiles, themes, 25 presets, live spectrum, experimental layouts and AutoEq import.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 
