@@ -1,5 +1,13 @@
 # 版本历史 / Changelog
 
+## v4.0.1 · 压缩器兼容性
+
+历史构建 / Archived
+
+修正关闭压缩时的中性参数和状态回读。
+
+Fixed neutral compression and state readback.
+
 ## v4.0.0 · 进阶调音
 
 历史构建 / Archived
