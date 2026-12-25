@@ -1,6 +1,6 @@
 <div align="center">
 
-
+![kuiro Equalizer](docs/banner.svg)
 
 # kuiro调音台
 
@@ -12,9 +12,9 @@
 
 </div>
 
-**v8.0.0 · 候选版 / Candidate**  
-全新品牌、版本中心、中英文更新日志、每日检查、下载校验和系统安装入口。  
-New identity, version center, bilingual history, daily checks, verified downloads and system installer handoff.
+**v8.0.0 · 稳定版 / Stable**  
+蓝紫渐变 K 图标与新品牌、版本中心、中英文更新日志、每日检查、下载校验和系统安装入口。  
+Blue-violet K icon, new identity, version center, bilingual history, daily checks, verified downloads and system installer handoff.
 
 用熟悉的播放器听歌，在独立调音台调整音色。先从「游戏原声·均衡」「钢琴独奏」或「华语流行」开始，再切到「原声·平直」对比。应用内的调音界面为中文。
 

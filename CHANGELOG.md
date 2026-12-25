@@ -5,11 +5,11 @@ Retrospective tags document development. Only published stable builds include pu
 
 ## v8.0.0 · kuiro调音台
 
-候选版 / Candidate
+稳定版 / Stable
 
-全新品牌、版本中心、中英文更新日志、每日检查、下载校验和系统安装入口。
+蓝紫渐变 K 图标与新品牌、版本中心、中英文更新日志、每日检查、下载校验和系统安装入口。
 
-New identity, version center, bilingual history, daily checks, verified downloads and system installer handoff.
+Blue-violet K icon, new identity, version center, bilingual history, daily checks, verified downloads and system installer handoff.
 
 ## v7.0.2 · 频谱响应
 
