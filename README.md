@@ -1,12 +1,12 @@
 # kuiro调音台 · 历史档案
 
-## v6.0.0 · 直接应用与状态保持
+## v7.0.0 · 组合音效
 
-历史构建 / Archived
+仅记录 / Notes only
 
-点预设立即应用，保留页面与音效状态，增加最近五份回退副本。
+新增自定义 5–32 段、独立开关、设备规则、配色、耳机资料索引、projectM 可视化和可选恢复。播放器定向受限。
 
-One-tap presets, persistent state and five recovery copies.
+Custom 5–32 bands, independent switches, device rules, colors, headphone index, projectM and recovery. Targeting is restricted.
 
 历史编号为事后整理。标签不代表该版本曾在 GitHub 发布。
 
